@@ -16,3 +16,10 @@ Lately I'm exploring:
   <sub>React · Next.js · TypeScript · React Native · Expo · Electron · Tailwind CSS · shadcn/ui · TanStack Query · Jotai · React Hook Form · Zod · Vitest · Storybook · Playwright · Maestro</sub>
 </details>
 
+<details>
+  <summary><sub>Open-source work</sub></summary>
+
+- [Next.js](https://github.com/vercel/next.js) — [#103167](https://github.com/vercel/next.js/pull/103167) · Open  
+  Prevent Webpack HMR sync from reloading other tabs.
+
+</details>
