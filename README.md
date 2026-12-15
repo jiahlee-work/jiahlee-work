@@ -1,5 +1,5 @@
 <p align="center">
-  Frontend Engineer × Product Thinking
+  <b>Frontend Engineer × Product Thinking</b>
 </p>
 
 Three years and two startups have shaped how I work:
@@ -18,7 +18,7 @@ Lately I'm exploring:
 
 ------
 
-<p align="center">Open Source Contributions</p>
+<p align="center"><b>Open Source Contributions</b></p>
 
 Next.js
 
